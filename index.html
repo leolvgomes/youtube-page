@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YouTube Mini Clone - HTML/CSS</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+      <div class="menu-item">🏠 Início</div>
+      <div class="menu-item">🔥 Em alta</div>
+      <div class="menu-item">📺 Inscrições</div>
+      <hr />
+      <div class="menu-item">🎵 Música</div>
+      <div class="menu-item">🎮 Jogos</div>
+      <div class="menu-item">📚 Educação</div>
+    </div>
+
+    <!-- HEADER -->
+    <header>
+      <img
+        src="https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg"
+      />
+      <div class="search-box">
+        <input type="text" placeholder="Pesquisar" />
+        <button class="search-btn">🔍</button>
+      </div>
+      <div class="icons">🔔 ⭐ 👤</div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+      <section class="video-area">
+        <div class="video-placeholder"></div>
+
+        <h2>Semana Front-end | Dia 01: Construindo uma Landing Page</h2>
+        <p>28.418 visualizações · 23 ago. 2022</p>
+
+        <div class="channel-box">
+          <img
+            src="https://yt3.ggpht.com/ytc/AMLnZu9UeHG3rroWAtxE-nC0BpvyEukgqS0bkkCm1.png"
+          />
+          <div>
+            <strong>DIO</strong><br />
+            83,3 mil inscritos
+          </div>
+          <button class="subscribe-btn">INSCREVA-SE</button>
+        </div>
+
+        <div class="like-buttons">
+          👍 2 mil 👎 Não gostei 🔗 Compartilhar ⬇ Download
+        </div>
+
+        <p style="margin-top: 20px">
+          Inicie uma aventura imersiva no mundo do Front-end com HTML e CSS...
+        </p>
+      </section>
+
+      <aside class="side-list">
+        <div class="video-card">
+          <div
+            class="thumb"
+            style="
+              background-image: url('https://i.ytimg.com/vi/5MgBikgcWnY/hqdefault.jpg');
+            "
+          ></div>
+          <div>
+            <strong>Geração Tech Unimed</strong>
+            <p>2,1 mi visualizações</p>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <div
+            class="thumb"
+            style="
+              background-image: url('https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg');
+            "
+          ></div>
+          <div>
+            <strong>Scrum Talks</strong>
+            <p>1,6 mi visualizações</p>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <div
+            class="thumb"
+            style="
+              background-image: url('https://i.ytimg.com/vi/aircAruvnKk/hqdefault.jpg');
+            "
+          ></div>
+          <div>
+            <strong>Machine Learning Avançado</strong>
+            <p>1,7 mi visualizações</p>
+          </div>
+        </div>
+      </aside>
+    </main>
+  </body>
+</html>
